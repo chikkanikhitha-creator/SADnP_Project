@@ -1,0 +1,19 @@
+# Ensure standard Git line ending behavior
+* text=auto
+
+# Treat all MATLAB and Simulink model/data files as binary (No text merges)
+*.slx binary
+*.sldd binary
+*.mat binary
+*.mlx binary
+*.slxc binary
+*.slreqx binary
+*.sltx binary
+*.p binary
+*.fig binary
+
+# Ensure MATLAB scripts and documentation remain plain text
+*.m text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
