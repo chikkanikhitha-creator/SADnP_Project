@@ -5,7 +5,7 @@ slprj/
 *.bak
 *~
 
-# Embedded Coder and code generation directories
+# Code generation directories
 *_ert_rtw/
 *_grt_rtw/
 codegen/
@@ -15,7 +15,6 @@ codegen/
 *.mex*
 *.log
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
-Desktop.ini
