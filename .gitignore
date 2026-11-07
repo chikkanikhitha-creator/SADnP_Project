@@ -1,0 +1,21 @@
+# Simulink cache and simulation artifacts
+slprj/
+*.slxc
+*.autosave
+*.bak
+*~
+
+# Embedded Coder and code generation directories
+*_ert_rtw/
+*_grt_rtw/
+codegen/
+
+# MATLAB temporary runtime files
+*.asv
+*.mex*
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
